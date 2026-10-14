@@ -3,12 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Soumyadeep Panja is an aspiring Data Scientist and Machine Learning Engineer focused on NLP, analytics, and cloud computing.">
-  <meta name="theme-color" content="#05080d">
-  <meta property="og:title" content="Soumyadeep Panja | Data Scientist Portfolio">
-  <meta property="og:description" content="Machine learning, NLP, data analytics, and cloud projects built with purpose.">
+  <meta name="description" content="Soumyadeep Panja — B.Tech CSE student building applied AI, machine learning, data science, and full-stack intelligent products.">
+  <meta name="theme-color" content="#080613">
+  <meta property="og:title" content="Soumyadeep Panja | AI, ML & Data Science Portfolio">
+  <meta property="og:description" content="Applied AI, generative AI, data science, optimization, and full-stack products by Soumyadeep Panja.">
   <meta property="og:type" content="website">
-  <title>Soumyadeep Panja | Data Scientist & ML Engineer</title>
+  <meta property="og:url" content="https://soumyadeep2006.github.io/Soumyadeep-Portfolio/">
+  <link rel="canonical" href="https://soumyadeep2006.github.io/Soumyadeep-Portfolio/">
+  <title>Soumyadeep Panja | AI, ML & Data Science</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Soumyadeep Panja",
+      "url": "https://soumyadeep2006.github.io/Soumyadeep-Portfolio/",
+      "sameAs": ["https://github.com/Soumyadeep2006", "https://linkedin.com/in/soumyadeep-panja1"],
+      "jobTitle": "AI / ML and Data Science Student"
+    }
+  </script>
   <style>
     @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
 
@@ -789,6 +801,59 @@
       margin-bottom: 27px;
     }
 
+    .project-kicker {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--cyan);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .project-media {
+      margin: 0 0 24px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #f5f7fb;
+    }
+
+    .project-media img {
+      display: block;
+      width: 100%;
+      max-height: 225px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .project-note {
+      display: inline-flex;
+      width: fit-content;
+      margin: -8px 0 18px;
+      padding: 5px 9px;
+      border: 1px solid rgba(137, 108, 255, 0.28);
+      border-radius: 999px;
+      background: rgba(137, 108, 255, 0.09);
+      color: #c5b7ff;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .experience-card {
+      padding: 30px;
+      border-radius: var(--radius-md);
+    }
+
+    .experience-card h3 { margin-bottom: 8px; font-size: 1.2rem; }
+    .experience-card p { color: var(--muted); }
+
     .project-actions {
       display: flex;
       flex-wrap: wrap;
@@ -1044,7 +1109,8 @@
       }
 
       .about-grid,
-      .contact-wrap {
+      .contact-wrap,
+      .experience-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1184,7 +1250,7 @@
         <li><a class="nav-link" href="#about">About</a></li>
         <li><a class="nav-link" href="#skills">Skills</a></li>
         <li><a class="nav-link" href="#projects">Projects</a></li>
-        <li><a class="nav-link" href="#certifications">Credentials</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
         <li><a class="nav-link" href="#contact">Contact</a></li>
       </ul>
       <a class="btn btn-primary nav-cta" href="#contact">Let's connect</a>
@@ -1201,15 +1267,15 @@
       <div class="hero-content container">
         <div>
           <div class="availability"><span class="status-dot"></span> Open to internships & opportunities</div>
-          <p class="eyebrow">Data · Intelligence · Impact</p>
+          <p class="eyebrow">AI · Data · Product Engineering</p>
           <h1>Soumyadeep <span class="gradient-text">Panja.</span></h1>
-          <div class="hero-role" aria-label="Aspiring Data Scientist, Machine Learning Engineer, NLP and AI Enthusiast">
+          <div class="hero-role" aria-label="AI and machine learning builder">
             <span class="typing-text"></span><span class="typing-cursor" aria-hidden="true"></span>
           </div>
-          <p class="hero-copy">I turn data into practical intelligence through machine learning, natural language processing, and thoughtful analytics. Currently building the skills and systems that solve real-world problems.</p>
+          <p class="hero-copy">B.Tech Computer Science and Engineering student building AI-first products—from voice agents and developer tools to business intelligence systems and optimization research.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary config-link" data-link="resume" href="#" target="_blank" rel="noopener">
-              View resume
+            <a class="btn btn-primary config-link" data-link="github" href="#" target="_blank" rel="noopener">
+              View GitHub
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
             </a>
             <a class="btn btn-secondary" href="#projects">Explore projects</a>
@@ -1239,10 +1305,10 @@
 
     <section class="stats" aria-label="Portfolio statistics">
       <div class="stats-grid glass container reveal">
-        <div class="stat"><strong class="stat-value" data-count="4">0</strong><span class="stat-label">Projects</span></div>
-        <div class="stat"><strong class="stat-value" data-count="2">0</strong><span class="stat-label">Certifications</span></div>
-        <div class="stat"><strong class="stat-value" data-count="15" data-suffix="+">0</strong><span class="stat-label">Technologies</span></div>
-        <div class="stat"><strong class="stat-value" data-count="3">0</strong><span class="stat-label">Focus Areas</span></div>
+        <div class="stat"><strong class="stat-value" data-count="9">0</strong><span class="stat-label">Projects</span></div>
+        <div class="stat"><strong class="stat-value" data-count="4">0</strong><span class="stat-label">AI focus areas</span></div>
+        <div class="stat"><strong class="stat-value" data-count="5" data-suffix="+">0</strong><span class="stat-label">Optimization methods</span></div>
+        <div class="stat"><strong class="stat-value" data-count="2">0</strong><span class="stat-label">Live demos</span></div>
       </div>
     </section>
 
@@ -1251,17 +1317,17 @@
         <div class="section-heading reveal">
           <p class="eyebrow">About me</p>
           <h2>Curious by nature.<br><span class="gradient-text">Driven by data.</span></h2>
-          <p>I am building a strong foundation across data science, machine learning, and modern AI, with a clear focus on turning ideas into useful products.</p>
+          <p>I pair computer-science fundamentals with hands-on AI work: developing user-facing systems, training and evaluating models, and translating complex workflows into practical tools.</p>
         </div>
         <div class="about-grid">
           <article class="about-card glass glow-card reveal">
             <h3>My journey</h3>
-            <p>As a B.Tech Data Science student, I enjoy moving between the analytical and creative sides of technology: understanding patterns, training models, communicating insight, and shipping approachable solutions.</p>
+            <p>As a B.Tech Computer Science and Engineering student, I enjoy moving between the analytical and product sides of technology: understanding problems, designing systems, and shipping approachable solutions.</p>
             <div class="education">
               <div class="education-icon">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3 10 9-5 9 5-9 5-9-5Z"/><path d="M7 12.5v4.2c2.7 2.1 7.3 2.1 10 0v-4.2M21 10v6"/></svg>
               </div>
-              <div><h4>B.Tech in Data Science</h4><span>2024–2028</span><span>Minor in Artificial Intelligence & Machine Learning</span></div>
+              <div><h4>B.Tech, Computer Science and Engineering</h4><span>Academic foundation in software systems, AI/ML, and data-driven development</span></div>
             </div>
           </article>
           <article class="about-card glass glow-card reveal delay-1">
@@ -1283,15 +1349,15 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Technical toolkit</p>
           <h2>Skills built for the<br><span class="gradient-text">full data lifecycle.</span></h2>
-          <p>From preparing raw data and training models to presenting insights and deploying useful experiences.</p>
+          <p>Evidence-based skills drawn from the projects represented below—not a generic keyword list.</p>
         </div>
         <div class="skills-grid">
-          <article class="skill-card glass glow-card reveal"><span class="skill-number">01 / CORE</span><h3>Programming & Data</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">MySQL</span></div></article>
-          <article class="skill-card glass glow-card reveal delay-1"><span class="skill-number">02 / ML</span><h3>Machine Learning</h3><div class="tags"><span class="tag">Scikit-Learn</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">Model Evaluation</span></div></article>
-          <article class="skill-card glass glow-card reveal delay-2"><span class="skill-number">03 / NLP</span><h3>Natural Language Processing</h3><div class="tags"><span class="tag">TF-IDF</span><span class="tag">Text Classification</span><span class="tag">Feature Engineering</span></div></article>
-          <article class="skill-card glass glow-card reveal"><span class="skill-number">04 / BI</span><h3>Analytics & Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">Data Storytelling</span></div></article>
-          <article class="skill-card glass glow-card reveal delay-1"><span class="skill-number">05 / CLOUD</span><h3>Cloud Platforms</h3><div class="tags"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Cloud Computing</span></div></article>
-          <article class="skill-card glass glow-card reveal delay-2"><span class="skill-number">06 / TOOLS</span><h3>Development & Deployment</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Streamlit</span><span class="tag">Jupyter</span></div></article>
+          <article class="skill-card glass glow-card reveal"><span class="skill-number">01 / AI SYSTEMS</span><h3>Applied & Generative AI</h3><div class="tags"><span class="tag">Gemini API</span><span class="tag">Ollama</span><span class="tag">Prompt Design</span><span class="tag">AI Workflows</span></div></article>
+          <article class="skill-card glass glow-card reveal delay-1"><span class="skill-number">02 / ML & NLP</span><h3>Machine Learning</h3><div class="tags"><span class="tag">Scikit-learn</span><span class="tag">TF-IDF</span><span class="tag">Classification</span><span class="tag">Model Evaluation</span></div></article>
+          <article class="skill-card glass glow-card reveal delay-2"><span class="skill-number">03 / DATA</span><h3>Data & Optimization</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Metaheuristics</span></div></article>
+          <article class="skill-card glass glow-card reveal"><span class="skill-number">04 / BACKEND</span><h3>APIs & Data Stores</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">MongoDB</span></div></article>
+          <article class="skill-card glass glow-card reveal delay-1"><span class="skill-number">05 / FRONTEND</span><h3>Product Interfaces</h3><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Streamlit</span></div></article>
+          <article class="skill-card glass glow-card reveal delay-2"><span class="skill-number">06 / WORKFLOW</span><h3>Development Practice</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">REST APIs</span><span class="tag">Docker Compose</span></div></article>
         </div>
       </div>
     </section>
@@ -1300,60 +1366,62 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Selected work</p>
-          <h2>Projects where data<br><span class="gradient-text">becomes useful.</span></h2>
-          <p>A selection of machine learning, NLP, prediction, and optimization work designed around practical problems.</p>
+          <h2>Built to explore.<br><span class="gradient-text">Built to be useful.</span></h2>
+          <p>Featured projects represent a deliberate mix of AI engineering, data science, product thinking, and implementation depth.</p>
         </div>
         <div class="projects-grid">
           <article class="project-card featured glass glow-card reveal">
             <div class="project-top"><span class="project-index">01</span><span class="featured-badge">Featured project</span></div>
-            <h3>FlixFinder-AI</h3>
-            <p>AI-powered movie discovery platform that recommends movies based on content similarity using NLP and Machine Learning.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Streamlit</span></div>
-            <div class="project-actions">
-              <a class="btn btn-secondary btn-small config-link" data-link="flexfinderGithub" href="#" target="_blank" rel="noopener">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-              <a class="btn btn-primary btn-small config-link" data-link="flexfinderDemo" href="#" target="_blank" rel="noopener">Live demo</a>
-            </div>
+            <span class="project-kicker">Personal agentic AI operating system · In progress</span>
+            <h3>NEXUX AI / Nexus AI</h3>
+            <p>A personal AI voice assistant and operating system with a FastAPI backend, Gemini-powered responses, wake-word detection, speech-to-text, voice activity detection, text-to-speech, web research, and controlled system/browser tools.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Gemini</span><span class="tag">Faster-Whisper</span><span class="tag">Piper TTS</span><span class="tag">OpenWakeWord</span></div>
+            <span class="project-note">Local source project · public repository not yet linked</span>
           </article>
           <article class="project-card glass glow-card reveal">
             <div class="project-top"><span class="project-index">02</span></div>
-            <h3>Diabetes Prediction System</h3>
-            <p>A classification-based health risk prediction system that processes patient indicators and delivers an accessible predictive result.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Scikit-Learn</span><span class="tag">Pandas</span><span class="tag">Streamlit</span></div>
-            <div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="diabetesGithub" href="#" target="_blank" rel="noopener">GitHub profile</a></div>
+            <span class="project-kicker">AI-powered business operating system</span>
+            <h3>VyaaparAI</h3>
+            <p>A full-stack platform for inventory, billing, customers, suppliers, payments, reports, and AI-powered business insights. Its published roadmap identifies predictive and automation features as future scope—not completed functionality.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">MongoDB</span><span class="tag">Gemini</span><span class="tag">Docker Compose</span></div>
+            <div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="vyaaparGithub" href="#" target="_blank" rel="noopener">GitHub</a><a class="btn btn-primary btn-small config-link" data-link="vyaaparDemo" href="#" target="_blank" rel="noopener">Live demo</a></div>
           </article>
           <article class="project-card glass glow-card reveal delay-1">
             <div class="project-top"><span class="project-index">03</span></div>
-            <h3>Fake News Detection using NLP</h3>
-            <p>An NLP text classification pipeline using TF-IDF and supervised learning to identify potentially misleading news content.</p>
-            <div class="tags"><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Classification</span><span class="tag">Python</span></div>
-            <div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="fakeNewsGithub" href="#" target="_blank" rel="noopener">GitHub profile</a></div>
+            <span class="project-kicker">AI developer assistant · In progress</span>
+            <h3>DevMind AI</h3>
+            <p>An AI developer assistant and project-intelligence workspace with authentication, conversation persistence, a FastAPI API, PostgreSQL via SQLAlchemy, local Ollama integration, and a React + TypeScript frontend.</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Ollama</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
+            <span class="project-note">Local source project · public repository not yet linked</span>
           </article>
           <article class="project-card glass glow-card reveal">
             <div class="project-top"><span class="project-index">04</span></div>
-            <h3>Cloud Task Scheduling Optimization</h3>
-            <p>An optimization-focused exploration of efficient cloud task allocation designed to improve resource utilization and scheduling performance.</p>
-            <div class="tags"><span class="tag">Cloud Computing</span><span class="tag">Optimization</span><span class="tag">Python</span><span class="tag">Algorithms</span></div>
-            <div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="cloudGithub" href="#" target="_blank" rel="noopener">GitHub profile</a></div>
+            <span class="project-kicker">Edge-cloud optimization research</span>
+            <h3>Cloud Task-Offloading Optimization</h3>
+            <figure class="project-media"><img src="assets/cloud-fitness-comparison.png" alt="Average fitness comparison chart from the Cloud Task-Offloading Optimization project"></figure>
+            <p>Simulates edge-cloud task offloading and compares baseline scheduling, PSO, DE, GA, Lion Optimization, and a proposed Hybrid GA-Lion approach across latency, energy, throughput, cost, load balancing, and other metrics.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Scikit-learn</span></div>
+            <div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="cloudGithub" href="#" target="_blank" rel="noopener">GitHub</a></div>
           </article>
+          <article class="project-card glass glow-card reveal delay-1"><div class="project-top"><span class="project-index">05</span></div><span class="project-kicker">Career-analysis tool</span><h3>AI Resume Screening System</h3><p>A Streamlit application that parses resumes, extracts skills, calculates an ATS-style score, identifies missing skills, classifies domains, and suggests roles and courses from local data.</p><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Pandas</span><span class="tag">Resume Parsing</span></div><span class="project-note">Local source project · public repository not yet linked</span></article>
+          <article class="project-card glass glow-card reveal"><div class="project-top"><span class="project-index">06</span></div><span class="project-kicker">Browser extension</span><h3>DSA Mentor</h3><p>An AI-powered DSA learning companion for LeetCode built as a Chrome Extension. It surfaces in-context help for hints, approaches, and complexity guidance while users work through problems.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Extension</span><span class="tag">LeetCode</span><span class="tag">OpenRouter API</span></div><span class="project-note">Local source project · public repository not yet linked</span></article>
+          <article class="project-card glass glow-card reveal delay-1"><div class="project-top"><span class="project-index">07</span></div><span class="project-kicker">Recommendation system</span><h3>FlixFinder-AI</h3><p>A movie discovery app with content-similarity recommendations, movie posters and metadata from OMDb, ratings, genre details, and a top-rated collection.</p><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Scikit-learn</span><span class="tag">TF-IDF</span><span class="tag">OMDb API</span></div><div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="flixfinderGithub" href="#" target="_blank" rel="noopener">GitHub</a><a class="btn btn-primary btn-small config-link" data-link="flixfinderDemo" href="#" target="_blank" rel="noopener">Live demo</a></div></article>
+          <article class="project-card glass glow-card reveal"><div class="project-top"><span class="project-index">08</span></div><span class="project-kicker">ML classification</span><h3>Diabetes Prediction</h3><p>A machine-learning prediction system that preprocesses patient indicators, trains a classifier, and returns an accessible diabetic/not-diabetic prediction. The project repository reports approximately 77% accuracy.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">Jupyter</span></div><div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="diabetesGithub" href="#" target="_blank" rel="noopener">GitHub</a></div></article>
+          <article class="project-card glass glow-card reveal delay-1"><div class="project-top"><span class="project-index">09</span></div><span class="project-kicker">Portfolio engineering</span><h3>Personal Portfolio</h3><p>This responsive GitHub Pages portfolio presents project evidence, technical focus, direct contact pathways, and verified public work in a lightweight static implementation.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div><div class="project-actions"><a class="btn btn-secondary btn-small config-link" data-link="portfolioGithub" href="#" target="_blank" rel="noopener">GitHub</a><a class="btn btn-primary btn-small config-link" data-link="portfolioLive" href="#" target="_blank" rel="noopener">Live site</a></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="certifications">
+    <section class="section" id="experience">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="eyebrow">Continued learning</p>
-          <h2>Credentials that support<br><span class="gradient-text">the work.</span></h2>
+          <p class="eyebrow">Experience & recognition</p>
+          <h2>Learning through<br><span class="gradient-text">hands-on delivery.</span></h2>
+          <p>Current evidence supports project-based experience. Recognition can be added here when source material such as a result page or certificate is available.</p>
         </div>
-        <div class="cert-grid">
-          <article class="cert-card glass glow-card reveal">
-            <div class="cert-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 7v5c0 4.7 3.4 7.6 8 9 4.6-1.4 8-4.3 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-            <div><h3>Google AI Essentials</h3><p>Coursera · Google</p><span class="cert-status">Certified</span></div>
-          </article>
-          <article class="cert-card glass glow-card reveal delay-1">
-            <div class="cert-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h8v4H8zM6 7h12v14H6z"/><path d="M9 12h6M9 16h4"/></svg></div>
-            <div><h3>Machine Learning</h3><p>Coursera</p><span class="cert-status">Certified</span></div>
-          </article>
+        <div class="experience-grid">
+          <article class="experience-card glass glow-card reveal"><span class="project-kicker">Project experience</span><h3>AI, data & full-stack builder</h3><p>Designed and implemented intelligent applications spanning voice interfaces, developer productivity, business operations, recommender systems, resume analysis, and cloud optimization.</p></article>
+          <article class="experience-card glass glow-card reveal delay-1"><span class="project-kicker">Public work</span><h3>Open-source project portfolio</h3><p>Maintains public project repositories and live demos for selected work. The VyaaparAI repository documents the product as a hackathon project focused on AI, business intelligence, full-stack development, and automation.</p></article>
         </div>
       </div>
     </section>
@@ -1408,14 +1476,16 @@
     const PORTFOLIO_CONFIG = {
       email: "soumyadeeppanja2024@gmail.com",
       emailHref: "mailto:soumyadeeppanja2024@gmail.com",
-      resume: "https://drive.google.com/file/d/14EELMPVsXK0nqf-DkFYxc1yPgJpv70Z9/view?usp=sharing",
       linkedin: "https://www.linkedin.com/in/soumyadeep-panja1",
       github: "https://github.com/Soumyadeep2006",
-      flexfinderGithub: "https://github.com/Soumyadeep2006/FlixFinder-AI",
-      flexfinderDemo: "https://flixfinder-ai-ehuluvdsekvg8slc386qqe.streamlit.app",
-      diabetesGithub: "https://github.com/Soumyadeep2006",
-      fakeNewsGithub: "https://github.com/Soumyadeep2006",
-      cloudGithub: "https://github.com/Soumyadeep2006"
+      vyaaparGithub: "https://github.com/Soumyadeep2006/VyaaparAI",
+      vyaaparDemo: "https://vyaaparai-zsc7.onrender.com",
+      cloudGithub: "https://github.com/Soumyadeep2006/Cloud-Task-Offloading-Optimization",
+      flixfinderGithub: "https://github.com/Soumyadeep2006/FlixFinder-AI",
+      flixfinderDemo: "https://flixfinder-ai-ehuluvdsekvg8slc386qqe.streamlit.app",
+      diabetesGithub: "https://github.com/Soumyadeep2006/diabetes-prediction",
+      portfolioGithub: "https://github.com/Soumyadeep2006/Soumyadeep-Portfolio",
+      portfolioLive: "https://soumyadeep2006.github.io/Soumyadeep-Portfolio/"
     };
 
     document.querySelectorAll(".config-link").forEach(link => {
@@ -1447,7 +1517,7 @@
       }
     });
 
-    const roles = ["Aspiring Data Scientist", "Machine Learning Engineer", "NLP & AI Enthusiast"];
+    const roles = ["AI / ML Builder", "Data Science Enthusiast", "Generative AI Developer", "Full-Stack AI Engineer"];
     const typingText = document.querySelector(".typing-text");
     let roleIndex = 0;
     let charIndex = 0;
